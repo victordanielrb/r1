@@ -1,5 +1,5 @@
-import RankPoder from "../rankPoder";
-import criarVingadores from "../vingadores";
+import RankPoder from "./rankPoder";
+import criarVingadores from "./vingadores";
 
 
 const personagens  = criarVingadores();

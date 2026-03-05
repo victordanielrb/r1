@@ -1,4 +1,4 @@
-import type { Personagem } from "./personagem";
+import { Personagem } from "./personagem";
 
 
 

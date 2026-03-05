@@ -39,5 +39,5 @@ export default class RankPoder {
         console.log(`Vencedor da resistência: ${this.vencedorResistencia.nome}`);
     }
 
-
+    
 }

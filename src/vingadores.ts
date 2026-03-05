@@ -1,5 +1,4 @@
 //Cria todos vingadores, pedi pra ia fazer também porque não vou escrever um por um 
-
 import { Personagem } from "./personagem";
 
 export default function criarVingadores(): Personagem[] {
