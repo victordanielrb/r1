@@ -6,7 +6,7 @@ export default class RankPoder {
     public vencedorResistencia: Personagem
 
     constructor(personagens:Personagem[]){
-        //ordena e pega o primeiro de cada atributo, logo o vencedor de cada atributo
+        //ordena e pega o primeiro de cada atributo, logo o vencedor de cada atributo kkkk
         //Tava dando pau e desecobri que mesmo definindo novas variaveis tava tudo apontando pro mesmo endereço
         const forcaPersonagems = [...personagens].sort((a, b) => b.atributos.forca - a.atributos.forca);
         const velocidadePersonagems = [...personagens].sort((a, b) => b.atributos.velocidade - a.atributos.velocidade);

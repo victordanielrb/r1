@@ -88,6 +88,18 @@ vingadores.push(new Personagem({
 }));
 
 vingadores.push(new Personagem({
+  nome: "Flavio Caça-Rato",
+  codinome: "Flavio Caça-Rato",
+  armaPrincipal: "Faca",
+  armaSecundaria: "Faca",
+  atributos: {
+    velocidade: 50,
+    forca: 50,
+    resistencia: 50
+  }
+}));
+
+vingadores.push(new Personagem({
   nome: "Wanda Maximoff",
   codinome: "Feiticeira Escarlate",
   armaPrincipal: "Magia Vermelha",
